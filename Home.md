@@ -4,9 +4,9 @@ ElasticSearch中文翻译计划：
 
 翻译小组成员：
 
-[Medcl](http://github.com/medcl)
+[medcl](http://github.com/medcl)
 
-darkyoung
+[darkyoung](http://github.com/darkyoung)
 
 [wuhaixing](http://github.com/wuhaixing)
 
