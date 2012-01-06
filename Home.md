@@ -16,3 +16,5 @@ ElasticSearch中文翻译计划：
 ***
 
 [**任务安排**](http://github.com/medcl/doc.elasticsearch.cn/wiki/%E4%BB%BB%E5%8A%A1%E5%AE%89%E6%8E%92)
+
+[**注意事项**](http://github.com/medcl/doc.elasticsearch.cn/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
