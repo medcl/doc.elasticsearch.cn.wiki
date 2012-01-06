@@ -6,7 +6,7 @@ ElasticSearch中文翻译计划：
 
 [medcl](http://github.com/medcl)
 
-[darkyoung](http://github.com/darkyoung)
+[葱爆牛肉](http://github.com/darkyoung)
 
 [wuhaixing](http://github.com/wuhaixing)
 
