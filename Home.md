@@ -10,3 +10,7 @@ darkyoung
 
 [wuhaixing](http://github.com/wuhaixing)
 
+
+
+
+[任务安排](http://github.com/medcl/doc.elasticsearch.cn/wiki/%E4%BB%BB%E5%8A%A1%E5%AE%89%E6%8E%92)
