@@ -4,6 +4,6 @@ ElasticSearch中文翻译计划：
 
 翻译小组成员：
 Medcl
-
+darkyoung
 
 
