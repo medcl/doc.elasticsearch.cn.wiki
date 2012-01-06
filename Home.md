@@ -1,0 +1,1 @@
+Welcome to the doc.elasticsearch.cn wiki!
