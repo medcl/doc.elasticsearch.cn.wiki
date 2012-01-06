@@ -6,4 +6,5 @@ ElasticSearch中文翻译计划：
 Medcl
 darkyoung
 
+wuhaixing@gmail.com
 
