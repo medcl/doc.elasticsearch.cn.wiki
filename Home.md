@@ -10,6 +10,7 @@ ElasticSearch中文翻译计划：
 
 [**词汇表**](http://github.com/medcl/doc.elasticsearch.cn/wiki/Glossary)
 
+[**翻译方式**](/medcl/doc.elasticsearch.cn/wiki/Method)
 ***
 翻译小组成员：
 
@@ -20,7 +21,6 @@ ElasticSearch中文翻译计划：
 [wuhaixing](http://github.com/wuhaixing)
 
 期待您的加入！
-
 
 
 
