@@ -20,6 +20,9 @@ ElasticSearch中文翻译计划：
 
 [wuhaixing](http://github.com/wuhaixing)
 
+[yang030405](https://github.com/yang030405)
+
+
 期待您的加入！
 
 
