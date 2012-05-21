@@ -22,6 +22,9 @@ ElasticSearch中文翻译计划：
 
 [yang030405](https://github.com/yang030405)
 
+[goog](https://github.com/goog)
+
+
 
 期待您的加入！
 
